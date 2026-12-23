@@ -11,7 +11,7 @@ Desarrollador full stack de México y estudiante de Informática. Hago apps web 
 
 ## 🏆 Primer lugar, Hackathon NVIDIA Oaxaca 2026
 
-Ganamos con **[VendIA](https://github.com/Addydx/VendIA)**, una app para vendedores ambulantes que cuenta monedas a partir de una foto. [Lee cómo fue](https://addydx.com/hackathon).
+Ganamos con **[VendIA](https://github.com/Addydx/VendIA)**, una app para vendedores ambulantes que cuenta monedas a partir de una foto. [Lee cómo fue](https://addydx.com/hackathon/).
 
 ## Proyectos
 
